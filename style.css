@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    padding: 2rem 1.5rem;
+    color: #d14032;
+    background: #ffeeee;
+    font-family: monospace;
+}
+
+h2 {
+    color: #da1595;
+    text-align: center;
+}
+
+
+.tab {
+    text-align: center;
+}
+
+.tabcontent {
+    display: none;
+}
+
+.tablinks.active {
+    background: #ffcd6c;
+    color: #d14032;
+    outline: 2px solid #d14032;
+}
+
+.card {
+    background: #ffcd6c;
+    border: 2px solid #ffbb33;
+    border-radius: 12px;
+    margin-top: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+#cheer {
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 0 0 0.5rem;
+    color: rgb(173, 9, 50)
+}
+
+.tagline {
+    color: #d14032;
+    margin: 0;
+}
+
+.hero {
+    position: relative;
+    max-width: 52rem;
+    min-height: 10rem;
+    margin: 0 auto 0.75rem;
+    text-align: center;
+    isolation: isolate;
+}
+
+.flower-cluster {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower {
+    position: absolute;
+    width: clamp(120px, 18vw, 200px);
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 14px rgba(209, 64, 50, 0.15));
+}
+
+.flower-left {
+    left: 4%;
+    top: 0.5rem;
+    transform: rotate(-18deg);
+}
+
+.flower-mid {
+    left: 50%;
+    top: -1.4rem;
+    transform: translateX(-50%) rotate(6deg);
+}
+
+.flower-right {
+    right: 4%;
+    top: 1rem;
+    transform: rotate(20deg);
+}
+
+.hero h1,
+.hero .tagline {
+    position: relative;
+    z-index: 1;
+}
+
+main {
+    max-width: 40rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+a {
+    color: #d14032;
+}
+
+button {
+    font: inherit;
+    background: #d14032;
+    color: #ffcd6c;
+    border: none;
+    border-radius: 999px;
+    padding: 0.6rem 1.2rem;
+    transition: transform 0.15s ease;
+    margin: auto;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+footer {
+    max-width: 40rem;
+    margin: 2rem auto 0;
+    text-align: center;
+    color: #f7b9b3;
+}
+
+.playlist {
+background: #ffcd6c;
+    border: 2px solid #ffbb33;
+    border-radius: 12px;
+    margin-top: 1.25rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size:larger
+}
+
+div.playlist {
+    text-align: center;
+}
+
+ul.myPL {
+    display: inline-block;
+    text-align: left;
+}
+
+.beginning, .mid, .end {
+    text-align: center;
+    font-size: 1.25rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.orange {
+    max-width: 55%;
+}
+
+.dolphin {
+    max-width: 60%
+}
+
+.zara {
+    max-width: 90%
+}
